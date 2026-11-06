@@ -1,0 +1,13 @@
+[user]
+	name = ducduongquang
+	email = ducquang2503@gmail.com
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+	wt = worktree
+[init]
+	defaultBranch = main
+[push]
+	autoSetupRemote = true

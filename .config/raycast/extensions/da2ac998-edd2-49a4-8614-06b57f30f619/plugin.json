@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pomodoro",
+  "description": "Pomodoro extension with menu-bar timer",
+  "author": {
+    "name": "asubbotin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pomodoro",
+    "timer"
+  ]
+}

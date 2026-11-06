@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-SVHXS5K4.js";async function o(n,s){return(await e())?.window.showInformationMessage(n,...s??[])}async function i(n){return(await e())?.window.showErrorMessage(n)}var r;try{r=(await import("vscode"))?.l10n?.t??((...n)=>{})}catch{r=()=>{}}var a=r;export{o as a,i as b,a as c};
