@@ -1,0 +1,26 @@
+# --- Theme ---
+# Popular picks: Catppuccin Mocha, Gruvbox Dark, Nord, or Monokai Pro
+theme = Catppuccin Mocha
+
+# --- Typography ---
+font-family = "JetBrains Mono"
+font-size = 14
+font-thicken = true
+
+# --- Background & Transparency ---
+# background-opacity = 0.92
+# background-blur = true
+
+# --- Window & Padding ---
+window-padding-x = 14
+window-padding-y = 14
+window-decoration = true
+
+# --- Cursor & Polish ---
+cursor-style = block
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+# --- Useful Keybindings ---
+keybind = ctrl+d=new_split:right
+keybind = ctrl+shift+w=close_surface
